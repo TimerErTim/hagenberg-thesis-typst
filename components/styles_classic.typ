@@ -75,20 +75,24 @@
       return it
     }
 
-    if it.element.func() == math.equation {
-      return link(it.element.location(), (
+    return if it.element.func() == math.equation {
+      let real-heading-counter = counter(heading).get()
+      counter(heading).update(counter(heading).at(it.element.location()))
+      context link(it.element.location(), (
         (it.supplement)(it.element),
         (
-          (it.element.numbering)(
+          numbering(
+            it.element.numbering,
             ..counter(math.equation).at(it.element.location()),
           )
             .trim("(", at: start)
             .trim(")", at: end)
         ),
       ).join(sym.space))
+      counter(heading).update(real-heading-counter)
+    } else {
+      it
     }
-
-    return it
   }
 
   doc

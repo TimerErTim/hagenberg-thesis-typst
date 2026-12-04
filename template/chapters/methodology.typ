@@ -8,7 +8,7 @@ Reference a:
 
 - Chapter: @introduction_heading.
 - Section: @nested_subheading.
-- Equation: @bayes_theorem.
+- Equation: @function_definition.
 
 // Let's show a small table
 #{
