@@ -37,6 +37,16 @@ Meinungen und Verhaltensweisen
 
 Let's reference @introduction_figure here.
 
+And define two functions:
+
+$
+  g(x) = x^3
+$
+
+$
+  f(x) = x^2
+$ <function_definition>
+
 === Very nested <nested_subheading>
 
 ==== Very very nested

@@ -7,6 +7,10 @@ Project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- References to equations now resolve hierarchical chapter numbering correctly ([#26](https://github.com/TimerErTim/hagenberg-thesis-typst/pull/26))
+
 ## [0.2.4] - 2026-11-18
 
 ### Added
