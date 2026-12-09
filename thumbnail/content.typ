@@ -18,7 +18,9 @@
 
 #import "../template/abbrev.typ": abbr
 #show: full-thesis.with(
-  thesis-style: if is-classic { THESIS_STYLE.classic } else {
+  thesis-style: if is-classic {
+    THESIS_STYLE.classic
+  } else {
     THESIS_STYLE.modern
   },
   titlepage: {

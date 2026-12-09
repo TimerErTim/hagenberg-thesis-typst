@@ -445,8 +445,7 @@ export, set the `include-print-size-control` template parameter to `true`:
 == Style hooks <style-hooks>
 
 Import `full-thesis`, then customize appearance and structure by passing style
-hooks to `full-thesis.with(...)`
-, such as:
+hooks to `full-thesis.with(...)` , such as:
 
 - `global-style` (fonts, page layout)
 - `document-style` (overall document)
@@ -473,8 +472,8 @@ Override only what you need.
 == Sections
 
 Most sections are optional and many can be opt-out of.
-Simply omitting them from the `full-thesis.with(...)`
-call will omit them from the document.
+Simply omitting them from the `full-thesis.with(...)` call will omit them from
+the document.
 Sections requiring explicit opt-out are specified with a `none` value:
 
 #codly(skips: ((3, 3),))

@@ -96,7 +96,9 @@
 ) = context {
   let default-styles = if thesis-style == THESIS_STYLE.modern {
     styles_modern
-  } else { styles_classic }
+  } else {
+    styles_classic
+  }
 
   // Define global styles that exist everywhere in the document (like fonts, page size, etc.)
   show: default-styles.global-style

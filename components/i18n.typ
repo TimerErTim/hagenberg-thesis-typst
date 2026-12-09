@@ -454,7 +454,9 @@
 #let i18n-page-counter(current, total, numbering: auto) = context {
   let lang = text.lang
   let numbering = page.numbering
-  let numbering = if numbering == auto or numbering == none { "1" } else {
+  let numbering = if numbering == auto or numbering == none {
+    "1"
+  } else {
     numbering
   }
   if lang == "de" [
