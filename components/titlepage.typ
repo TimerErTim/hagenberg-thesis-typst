@@ -20,7 +20,9 @@
   study-program: auto,
   place-of-study: auto,
 ) = context [
-  #let place-of-study = if place-of-study == auto { "Hagenberg" } else {
+  #let place-of-study = if place-of-study == auto {
+    "Hagenberg"
+  } else {
     place-of-study
   }
   #let study-program = if study-program == auto {
@@ -43,7 +45,9 @@
   }
   #let submission-date = if submission-date == auto {
     if document.date == auto { datetime.today() } else { document.date }
-  } else { submission-date }
+  } else {
+    submission-date
+  }
 
   #set text(size: 10pt)
   #show: apply-sans-font.with(other-fonts: ("Verdana",))

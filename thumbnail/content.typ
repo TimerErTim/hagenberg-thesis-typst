@@ -18,7 +18,9 @@
 
 #import "../template/abbrev.typ": abbr
 #show: full-thesis.with(
-  thesis-style: if is-classic { THESIS_STYLE.classic } else {
+  thesis-style: if is-classic {
+    THESIS_STYLE.classic
+  } else {
     THESIS_STYLE.modern
   },
   titlepage: {
@@ -48,7 +50,10 @@
         implementation chapter.],
     )
   ],
-  abbreviations: abbr, // Can be deleted if you don't need abbreviations
+  abbreviations: abbr
+    + range(30)
+      .map(it => ("Abbreviation " + str(it), [Description #it]))
+      .to-dict(), // Can be deleted if you don't need abbreviations
   bibl: bibliography("../template/bib.yaml"), // Can be replaced with a BibLaTex file
 )
 

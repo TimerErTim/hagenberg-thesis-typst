@@ -5,7 +5,9 @@
 
 #let base-style(style) = if style == THESIS_STYLE.modern {
   styles_modern
-} else { styles_classic }
+} else {
+  styles_classic
+}
 
 /// Shows the declaration page with the given style.
 /// - style-preface (): A function that takes the content, styles it and returns a styled content.
@@ -97,7 +99,9 @@
   // Content
   context heading(level: 1, if thesis-style == THESIS_STYLE.modern {
     i18n-translation("preamble", text.lang)
-  } else { i18n-translation("preface", text.lang) })
+  } else {
+    i18n-translation("preface", text.lang)
+  })
   content
 }
 
@@ -138,6 +142,7 @@
 
   // Content
   context heading(level: 1, i18n-translation("abbreviations", text.lang))
+  show figure: set block(breakable: true)
   table(
     columns: (2fr, 7fr),
     table.header(strong(i18n("abbreviation")), strong(i18n("description"))),
