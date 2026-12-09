@@ -7,6 +7,8 @@ Project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.5] - 2026-12-09
+
 ### Fixed
 
 - References to equations now resolve hierarchical chapter numbering correctly ([#26](https://github.com/TimerErTim/hagenberg-thesis-typst/pull/26))
@@ -105,7 +107,8 @@ Project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 - Switch license to MIT-0
 
-[Unreleased]: https://github.com/TimerErTim/hagenberg-thesis-typst/compare/v0.2.4...HEAD
+[Unreleased]: https://github.com/TimerErTim/hagenberg-thesis-typst/compare/v0.2.5...HEAD
+[0.2.5]: https://github.com/TimerErTim/hagenberg-thesis-typst/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/TimerErTim/hagenberg-thesis-typst/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/TimerErTim/hagenberg-thesis-typst/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/TimerErTim/hagenberg-thesis-typst/compare/v0.2.1...v0.2.2
