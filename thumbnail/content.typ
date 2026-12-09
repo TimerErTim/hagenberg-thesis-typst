@@ -48,7 +48,10 @@
         implementation chapter.],
     )
   ],
-  abbreviations: abbr, // Can be deleted if you don't need abbreviations
+  abbreviations: abbr
+    + range(30)
+      .map(it => ("Abbreviation " + str(it), [Description #it]))
+      .to-dict(), // Can be deleted if you don't need abbreviations
   bibl: bibliography("../template/bib.yaml"), // Can be replaced with a BibLaTex file
 )
 
